@@ -295,7 +295,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 7eedcd84e28996948bd6f92124bb0e15, type: 3}
+    m_Font: {fileID: 12800000, guid: a2a2ed2d8342dc74dbe72ee6096a02b6, type: 3}
     m_FontSize: 14
     m_FontStyle: 0
     m_BestFit: 1
@@ -401,7 +401,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 7eedcd84e28996948bd6f92124bb0e15, type: 3}
+    m_Font: {fileID: 12800000, guid: a2a2ed2d8342dc74dbe72ee6096a02b6, type: 3}
     m_FontSize: 14
     m_FontStyle: 0
     m_BestFit: 1
@@ -714,7 +714,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 7eedcd84e28996948bd6f92124bb0e15, type: 3}
+    m_Font: {fileID: 12800000, guid: a2a2ed2d8342dc74dbe72ee6096a02b6, type: 3}
     m_FontSize: 14
     m_FontStyle: 0
     m_BestFit: 1
@@ -726,7 +726,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: TANKYOU FOR PLAYING!
+  m_Text: THANK YOU FOR PLAYING!
 --- !u!222 &1292296970
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1082,7 +1082,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 7eedcd84e28996948bd6f92124bb0e15, type: 3}
+    m_Font: {fileID: 12800000, guid: a2a2ed2d8342dc74dbe72ee6096a02b6, type: 3}
     m_FontSize: 14
     m_FontStyle: 0
     m_BestFit: 1
